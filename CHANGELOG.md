@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Repository renamed to `Simow-az/Glofas-training`: links, Binder/Colab/Kaggle badges, book address and
+  the download address of the observations point to it; fix of the indentation of the QA workflow.
 - Generalised the ICAR 2026 workshop material into GloFAS tutorials for all users.
 - Restructured the repository following the ECMWF Jupyter Book submodule template
   (notebooks at the root with descriptive names, `img/`, `intro.md`, `requirements.txt`,

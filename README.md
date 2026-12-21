@@ -6,7 +6,7 @@ Hands-on Jupyter notebook tutorials on the **Global Flood Awareness System (GloF
 The tutorials show how to access, analyse, visualise and evaluate GloFAS river discharge data
 with Python, using [earthkit](https://earthkit.readthedocs.io) and data from the
 [CEMS Early Warning Data Store (EWDS)](https://ewds.climate.copernicus.eu).
-They are published as a Jupyter Book: https://ecmwf-training.github.io/glofas-tutorials/
+They are published as a Jupyter Book: https://simow-az.github.io/Glofas-training/
 
 ## Tutorials
 

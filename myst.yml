@@ -23,10 +23,10 @@ project:
   exclude:
     - developer/*
     - downloads/*
-  github: https://github.com/ecmwf-training/glofas-tutorials
+  github: https://github.com/Simow-az/Glofas-training
   thebe:
     binder:
-      repo: ecmwf-training/glofas-tutorials
+      repo: Simow-az/Glofas-training
       provider: github
       url: https://mybinder.org
       ref: main

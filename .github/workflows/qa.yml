@@ -62,7 +62,7 @@ jobs:
             echo "has_notebooks=false" >> "$GITHUB_OUTPUT"
           fi
 
-    notebook-qa:
+  notebook-qa:
     needs: detect-notebooks
     if: needs.detect-notebooks.outputs.has_notebooks == 'true'
     permissions:
