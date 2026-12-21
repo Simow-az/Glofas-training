@@ -7,3 +7,7 @@
 # The .cdsapirc example (glofas-data-access.ipynb) ends a line with the bare EWDS API address: lychee reads the
 # notebook file as text and appends the line break, giving ".../api/n". The address itself is valid.
 ^https://ewds\.climate\.copernicus\.eu/api/n$
+
+# Binder launch links (badges at the top of the notebooks): they start a Binder session and refuse
+# automated requests (403), although they work in a browser
+^https://mybinder\.org/v2/
