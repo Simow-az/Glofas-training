@@ -62,9 +62,13 @@ jobs:
             echo "has_notebooks=false" >> "$GITHUB_OUTPUT"
           fi
 
-  notebook-qa:
+    notebook-qa:
     needs: detect-notebooks
     if: needs.detect-notebooks.outputs.has_notebooks == 'true'
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: write
     uses: ecmwf-training/reusable-workflows/.github/workflows/notebook-qa.yml@v1
     with:
       notebooks: ${{ needs.detect-notebooks.outputs.notebooks }}
