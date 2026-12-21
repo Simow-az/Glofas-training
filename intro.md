@@ -79,11 +79,11 @@ and the [CEMS-Flood documentation](https://confluence.ecmwf.int/display/CEMS).
 ### Installation
 
 Download the tutorials, with git or as a ZIP file from the
-[GitHub repository](https://github.com/ecmwf-training/glofas-tutorials):
+[GitHub repository](https://github.com/Simow-az/Glofas-training):
 
 ```sh
-git clone https://github.com/ecmwf-training/glofas-tutorials.git
-cd glofas-tutorials
+git clone https://github.com/Simow-az/Glofas-training.git
+cd Glofas-training
 ```
 
 Then create the Python environment (Python 3.10 or later) with conda:
